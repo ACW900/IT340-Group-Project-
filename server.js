@@ -28,8 +28,8 @@ const logger = winston.createLogger({
 const transporter = nodemailer.createTransport({
   service: 'gmail',
   auth: {
-    user: 'gameatlasemail@gmail.com',
-    pass: 'fezq prdj befw hrqy'
+    user: process.env.GMAIL_USER,
+    pass: process.env.GMAIL_APP_PASSWORD // set on the server; never commit credentials
   }
 });
 
