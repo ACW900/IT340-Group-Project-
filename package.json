@@ -1,0 +1,21 @@
+{
+  "name": "gameatlas-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "express-mongo-sanitize": "^2.2.0",
+    "mongoose": "^9.5.0",
+    "validator": "^13.15.35",
+    "winston": "^3.19.0",
+    "winston-syslog": "^2.7.1"
+  }
+}
